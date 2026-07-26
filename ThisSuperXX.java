@@ -1,0 +1,47 @@
+class Base
+{
+    public int i;
+
+    public Base()
+    {
+        
+        System.out.println("inside Base constructor");
+        this.i=11;
+    }
+
+
+    public void fun()
+    {
+        System.out.println("Inside base fun");
+    }
+}
+
+
+class Derived extends Base
+{
+    public int i;
+
+    public Derived()
+    {
+        System.out.println("Insuide derived constuctor");
+        this.i=21;
+    }
+
+    public void gun()
+    {
+        System.out.println("Inside gun of derived");
+        System.out.println("Value of i :"+i);
+        System.out.println("Value of i from base :"+super.i);
+    }
+}
+
+
+class ThisSuperXX
+{
+    public static void main(String A[])
+    {
+        Derived  dobj = new Derived();
+
+        dobj.gun();
+    }
+}

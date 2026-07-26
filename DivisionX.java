@@ -1,0 +1,23 @@
+import java.util.*;
+
+class DivisionX
+{
+    public static void main(String A[]) 
+    {
+        Scanner sobj = new Scanner(System.in);
+
+        int No1=0, No2=0, Ans= 0;
+
+        System.out.println("Enter first No");
+        No1= sobj.nextInt();
+
+        
+        System.out.println("Enter Second No");
+        No2= sobj.nextInt();
+
+        Ans= No1/No2;
+
+        System.out.println("Division is:"+Ans);
+
+    }
+}
